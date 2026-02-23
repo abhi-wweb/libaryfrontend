@@ -1,0 +1,132 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== PAGE BACKGROUND ===== */
+.profile {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.profile h1 {
+  color: white;
+  margin-bottom: 30px;
+  font-size: 32px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* ===== PROFILE CARD ===== */
+.profile-card {
+  background: white;
+  width: 100%;
+  max-width: 380px;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* ===== AVATAR ===== */
+.avatar {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #4e73df, #224abe);
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.avatar:hover {
+  transform: scale(1.1);
+}
+
+/* ===== TEXT ===== */
+.profile-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.profile-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* ===== BUTTON ===== */
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #e74a3b, #c0392b);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== BACK LINK ===== */
+.back-home {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #4e73df;
+  transition: 0.3s;
+}
+
+.back-home:hover {
+  text-decoration: underline;
+}
+
+/* ===== NO USER TEXT ===== */
+.no-user {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 25px;
+  }
+
+  .profile h1 {
+    font-size: 24px;
+  }
+}

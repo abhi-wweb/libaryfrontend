@@ -1,0 +1,245 @@
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== ADMIN PAGE ===== */
+.admin-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #f3f8ff, #fff7f0);
+}
+
+/* ===== HEADER ===== */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.admin-header h1 {
+  font-size: 28px;
+  color: #6c63ff;
+}
+
+.logout-btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+background: linear-gradient(135deg, #4e73df, #1cc88a);  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(108, 99, 255, 0.35);
+}
+
+/* ===== FILES SECTION ===== */
+.files-section {
+  background: rgb(39, 36, 36);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.admin-table thead {
+  background: #6c63ff;
+  color: rgb(208, 203, 203);
+  border-radius: 20px;
+}
+
+.admin-table tbody tr {
+  transition: background 0.3s ease;
+}
+
+.admin-table tbody tr:nth-child(even) {
+  background: #171718;
+}
+
+.admin-table tbody tr:hover {
+  background: #212123;
+}
+
+.admin-table a {
+  color: #6c63ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.admin-table a:hover {
+  text-decoration: underline;
+}
+
+/* ===== DELETE BUTTON ===== */
+.delete-btn {
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: none;
+  background: #ff4d4d;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(255, 77, 77, 0.35);
+}
+
+/* ===== LOADING & EMPTY ===== */
+.files-section p {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  padding: 20px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 800px) {
+  .admin-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .admin-table {
+    min-width: 100%;
+  }
+}
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== ADMIN LOGIN PAGE ===== */
+.admin-login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+background: linear-gradient(135deg, #4e73df, #1cc88a);  padding: 20px;
+}
+
+.admin-login-page h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #e9e9ed;
+  text-align: center;
+}
+
+/* ===== LOGIN FORM ===== */
+.admin-login-form {
+  background: white;
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-login-form input {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.admin-login-form input:focus {
+  border-color: #f7f7f9;
+}
+
+/* ===== BUTTON GROUP ===== */
+.admin-btn-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* ===== LOGIN BUTTON ===== */
+.admin-login-form button[type="submit"] {
+  flex: 1;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+background: linear-gradient(135deg, #4e73df, #1cc88a);  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.admin-login-form button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.35);
+}
+
+/* ===== CANCEL BUTTON ===== */
+.cancel-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  color: #333;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background: #e0e0e0;
+}
+
+/* ===== ERROR TEXT ===== */
+.error-text {
+  color: #ff4d4d;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 5px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 500px) {
+  .admin-login-form {
+    padding: 25px 20px;
+  }
+
+  .admin-btn-group {
+    flex-direction: column;
+  }
+
+  .admin-btn-group button {
+    width: 100%;
+  }
+}
